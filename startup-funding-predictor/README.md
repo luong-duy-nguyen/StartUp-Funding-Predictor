@@ -47,14 +47,7 @@ Kaggle, [Startup Investments (Crunchbase)](https://www.kaggle.com/datasets/arind
 ├── figures/                    # charts used in the presentation
 └── results/                    # metric tables saved by the notebooks
 ```
-
-## How to run
-```bash
-pip install -r requirements.txt
-jupyter notebook notebooks/          # run 01, then 02, then 03
-streamlit run app.py
-```
-**In Colab:** `!git clone https://github.com/[USERNAME]/[REPO].git`, then `%cd [REPO]`, then `%pip install -r requirements.txt`, then open each notebook. Notebook 03 runs in about 1 minute on a Colab GPU (Runtime → Change runtime type → T4 GPU), or about 8 minutes on CPU.
+Start with the [exploratory data analysis](notebooks/01_eda.ipynb), then read the [modeling notebook and complete project write-up](notebooks/02_modeling.ipynb).
 
 ## Team
-[Names and who did what]
+Jayden Lee, Luong Nguyen, Ayushmaan Mukherjee 
