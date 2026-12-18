@@ -3,6 +3,6 @@ numpy>=1.26
 scikit-learn>=1.5
 matplotlib>=3.8
 streamlit>=1.38
-# Only needed for notebook 03 (GLiNER add-on):
+# Only needed for notebook 3 (GLiNER add-on):
 gliner==0.2.30
 accelerate>=1.1
