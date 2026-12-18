@@ -1,0 +1,7 @@
+model,test set,precision,recall,f1
+Rule baseline,seen wording,0.811,0.745,0.777
+Rule baseline,unseen wording,0.727,0.64,0.681
+GLiNER zero-shot,seen wording,0.955,0.864,0.907
+GLiNER zero-shot,unseen wording,0.97,0.933,0.951
+GLiNER fine-tuned,seen wording,0.993,0.994,0.993
+GLiNER fine-tuned,unseen wording,0.992,0.992,0.992

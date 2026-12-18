@@ -1,0 +1,5 @@
+,With rounds,With rounds,With rounds,Without rounds,Without rounds,Without rounds
+,RMSE (log10 $),R²,Typical miss (x times),RMSE (log10 $),R²,Typical miss (x times)
+Baseline (always guess the average),1.017,-0.0,10.4,1.017,-0.0,10.4
+Linear regression,0.77,0.426,5.9,0.864,0.278,7.3
+Random forest,0.753,0.452,5.7,0.854,0.295,7.1
