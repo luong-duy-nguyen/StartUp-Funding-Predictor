@@ -65,7 +65,10 @@ else:
                              default=["Biotechnology", "Software", "E-Commerce"])
     view = df[df["market"].isin(sectors)] if sectors else df
     st.subheader("Median total funding by founding year")
-    chart = view.groupby(["founded_year", "market"])["funding_usd"].median().unstack()
+    grouped = view.groupby(["founded_year", "market"])["funding_usd"]
+    # Hide years with fewer than 10 startups in a sector, where one company can swing the median.
+    chart = grouped.median().unstack().where(grouped.count().unstack() >= 10)
+    chart.index = chart.index.astype(str)
     st.line_chart(chart / 1e6, y_label="Median funding ($M)")
     st.subheader("Summary")
     summary = view.groupby("market")["funding_usd"].agg(startups="count", median="median")
