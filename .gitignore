@@ -1,0 +1,17 @@
+# Raw Kaggle download (fetched automatically by src/data_prep.py)
+**/data/raw/
+
+# Saved models
+**/models/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment and OS files
+.env
+.venv/
+.DS_Store
