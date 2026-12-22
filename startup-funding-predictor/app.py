@@ -2,6 +2,8 @@
 
 Run locally:  streamlit run app.py
 """
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 import streamlit as st
@@ -14,7 +16,8 @@ st.set_page_config(page_title="Startup Funding Predictor", layout="wide")
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("data/clean_data.csv")
+    # Look for the data next to app.py, so the app works from any folder.
+    return pd.read_csv(Path(__file__).parent / "data" / "clean_data.csv")
 
 
 @st.cache_resource
